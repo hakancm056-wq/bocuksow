@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aşk Testi</title>
+    <style>
+        body {
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            min-height: 100vh; margin: 0; background-color: #fce4ec; font-family: 'Arial', sans-serif;
+            text-align: center; overflow: hidden;
+        }
+        .container { padding: 20px; z-index: 10; }
+        #resim-alani { margin: 20px 0; min-height: 300px; display: flex; justify-content: center; align-items: center; }
+        #ana-resim {
+            width: 400px; /* Resim büyük başlıyor */
+            border: 8px solid white; border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        h1 { color: #d81b60; font-size: 30px; }
+        .buton-grubu { display: flex; gap: 20px; justify-content: center; align-items: center; margin-top: 30px; }
+        button {
+            padding: 15px 30px; font-size: 18px; font-weight: bold; cursor: pointer;
+            border: none; border-radius: 12px; transition: all 0.2s ease;
+        }
+        #melih-btn { background-color: #2196f3; color: white; position: relative; }
+        #sude-btn { background-color: #f48fb1; color: white; }
+        #mesaj { margin-top: 40px; font-size: 24px; color: #880e4f; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Kim Daha Çok Seviyor?</h1>
+        
+        <div id="resim-alani">
+            <img id="ana-resim" src="ab.jpg" alt="Bizim Resmimiz">
+        </div>
+
+        <div class="buton-grubu">
+            <button id="melih-btn" onclick="melihEvet()">Melih daha çok seviyor</button>
+            <button id="sude-btn" onclick="sudeBaskisi()">Sude daha çok seviyor</button>
+        </div>
+
+        <div id="mesaj"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
